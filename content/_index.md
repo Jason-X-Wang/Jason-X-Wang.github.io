@@ -126,22 +126,6 @@ sections:
         name: fadeInUp
 
   - block: collection
-    id: working-papers
-    content:
-      title: "✍️ Working Papers"
-      filters:
-        folders:
-          - publications
-        publication_type: "manuscript"
-      count: 0
-    design:
-      view: citation
-      spacing:
-        padding: ["1.5rem", 0, "1.5rem", 0]
-      animation:
-        name: fadeInUp
-
-  - block: collection
     id: book-chapters
     content:
       title: "📖 Book Chapters"

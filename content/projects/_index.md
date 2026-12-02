@@ -11,8 +11,8 @@ design:
 sections:
   - block: collection
     content:
-      title: Selected Projects
-      text: I enjoy making things. Here are a selection of projects that I have worked on over the years.
+      title: Research Projects
+      text: Ongoing and selected research projects in sustainable supply chain management, manufacturing innovation, and operational decision analytics.
       filters:
         folders:
           - projects
@@ -22,5 +22,5 @@ sections:
       columns: 3
       show_date: false
       show_read_time: false
-      show_read_more: false
+      show_read_more: true
 ---

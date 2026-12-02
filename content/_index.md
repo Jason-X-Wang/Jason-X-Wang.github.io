@@ -92,7 +92,7 @@ sections:
         * 2025 Chartered Institute of Logistics & Transport (CILT) annual Logistics Research Network Conference (LRN) | LRN Conference Review Panel Member
 
         **Grant/Funding Review**
-        * Invited Expert Assessor (November 2026), the Dutch Research Council (NWO) – Invited to assess grant applications for the ‘KIC Demand-driven Research By Consortia S – 2026’ call
+        * Invited Expert Assessor (2026), Dutch Research Council (NWO)
 
         **Journal Reviewers ([Publon/Web of Science](https://www.webofscience.com/wos/author/record/AAX-7454-2020))**
         * Production and Operations Management
